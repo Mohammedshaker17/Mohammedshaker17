@@ -1,8 +1,8 @@
 {
  "stats": {
-  "total": 206,
-  "current_streak": 51,
-  "longest_streak": 51,
+  "total": 207,
+  "current_streak": 52,
+  "longest_streak": 52,
   "best_day": {
    "date": "2026-06-23",
    "level": 4,
@@ -1832,6 +1832,11 @@
   },
   {
    "date": "2026-11-29",
+   "level": 1,
+   "count": 1
+  },
+  {
+   "date": "2026-11-30",
    "level": 0,
    "count": 0
   }
